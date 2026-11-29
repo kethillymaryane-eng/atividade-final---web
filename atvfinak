@@ -1,0 +1,24 @@
+papelaria-encanto/
+├── manage.py
+├── requirements.txt
+├── papelaria/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── loja/
+│   ├── __init__.py
+│   ├── models.py
+│   ├── views.py
+│   ├── forms.py
+│   ├── urls.py
+│   └── admin.py
+├── templates/
+│   ├── base.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── lista.html
+│   ├── formulario.html
+│   └── confirmar_exclusao.html
+└── static/
+    └── style.css
